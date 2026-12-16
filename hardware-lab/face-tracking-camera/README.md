@@ -19,16 +19,3 @@ The Python script is adapted from Shubham Santosh's OpenCV face tracker (credite
 ## Tools
 
 Python, OpenCV, pySerial, Arduino (C/C++), two servo motors
-
-## How to run
-
-1. Upload `face_rec_dec9a` to the Arduino.
-2. Install the Python dependencies:
-   ```bash
-   pip install opencv-python pyserial
-   ```
-3. Set the serial port in `face_tracking.py` (currently `com4`), then run:
-   ```bash
-   python face_tracking.py
-   ```
-4. Press `q` to quit.

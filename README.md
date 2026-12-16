@@ -18,6 +18,9 @@ Projects and assignments from my B.Sc. in Electrical Engineering at Tel Aviv Uni
 | [Gesture-controlled car](hardware-lab/gesture-controlled-car/) | IMU glove controlling a 3D-printed car over an NRF24L01 radio link |
 
 ### Programming
+
+Written entirely by hand in early 2024, when AI coding tools were not yet good enough for this kind of work.
+
 | Project | Description |
 | --- | --- |
 | [Hotel management](programming/hotel-management-oop/) | Python OOP model of hotel rooms, guests and minibars |
@@ -31,4 +34,4 @@ hardware-lab/         Arduino lab projects
 programming/          Python and MATLAB coursework
 ```
 
-Each project folder has its own README with details and instructions for running it.
+Each project folder has its own README with details.
