@@ -1,6 +1,6 @@
 # TAU Projects
 
-Projects and assignments from my B.Sc. in Electrical Engineering at Tel Aviv University (expected 2028). They cover analog circuit design, embedded and control systems on Arduino, and object-oriented programming in Python and MATLAB.
+Projects and assignments from my B.Sc. in Electrical Engineering at Tel Aviv University (expected 2028). They cover analog circuit design, CMOS VLSI design, embedded and control systems on Arduino, and object-oriented programming in Python and MATLAB.
 
 ## Projects
 
@@ -8,6 +8,13 @@ Projects and assignments from my B.Sc. in Electrical Engineering at Tel Aviv Uni
 | Project | Description |
 | --- | --- |
 | [Three-stage NMOS amplifier](analog-electronics/three-stage-nmos-amplifier/) | 42 dB band-pass amplifier with a differential output, designed and verified in PSpice |
+
+### VLSI
+| Project | Description |
+| --- | --- |
+| [Intro to VLSI assignments](vlsi/intro-to-vlsi/) | CMOS gate design in Cadence Virtuoso: NMOS switch resistance, complex-gate layout with DRC/LVS/extraction, and inverter vs. NOR power and delay |
+
+A larger four-person VLSI design project will be added here in the future.
 
 ### Hardware Exposure Lab (Arduino)
 | Project | Description |
@@ -30,6 +37,7 @@ Written entirely by hand in early 2024, when AI coding tools were not yet good e
 
 ```
 analog-electronics/   analog circuit design (OrCAD PSpice)
+vlsi/                 CMOS VLSI design (Cadence Virtuoso)
 hardware-lab/         Arduino lab projects
 programming/          Python and MATLAB coursework
 ```
