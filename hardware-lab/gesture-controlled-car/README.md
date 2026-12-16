@@ -31,10 +31,3 @@ A wireless robotic car driven by hand gestures. A glove-mounted MPU6050 measures
 ## Tools
 
 Arduino (C/C++), [NRFLite](https://github.com/dparson55/NRFLite) and TinyMPU6050 libraries
-
-## How to run
-
-1. Install the `NRFLite` and `TinyMPU6050` libraries from the Arduino Library Manager.
-2. Wiring is listed in the comment at the top of each sketch (NRF24L01: CE = 7, CSN = 8, powered from 3.3 V only).
-3. Upload `TSM` to the glove's Arduino and `RCV` to the car's Arduino.
-4. Hold your hand still while the transmitter powers up, so it can calibrate.

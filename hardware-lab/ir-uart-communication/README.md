@@ -15,9 +15,3 @@ Asynchronous serial (UART) communication between two Arduinos over an infrared l
 ## Tools
 
 Arduino (C/C++), Arduino IDE
-
-## How to run
-
-1. Upload `TRANSMITER_oct28a` to one Arduino and `reciver_oct28a` to a second one.
-2. Open the Serial Monitor of both boards at 9600 baud.
-3. Type a message into the transmitter's Serial Monitor; it appears on the receiver side with timing statistics.

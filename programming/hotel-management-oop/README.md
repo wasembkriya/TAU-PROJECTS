@@ -14,9 +14,3 @@ An object-oriented model of a small hotel, built from three classes: `Minibar`, 
 ## Tools
 
 Python 3 (standard library only)
-
-## How to run
-
-```bash
-python Hotel_oop_python.py
-```

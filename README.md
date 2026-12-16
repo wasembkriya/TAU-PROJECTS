@@ -31,4 +31,4 @@ hardware-lab/         Arduino lab projects
 programming/          Python and MATLAB coursework
 ```
 
-Each project folder has its own README with details and instructions for running it.
+Each project folder has its own README with details.

@@ -17,9 +17,3 @@ A control system for the classic ball-and-beam setup: a servo tilts the beam to 
 ## Tools
 
 Arduino (C/C++), [PID_v1](https://github.com/br3ttb/Arduino-PID-Library) library, Servo library, ultrasonic distance sensor
-
-## How to run
-
-1. Install the `PID` library by Brett Beauregard from the Arduino Library Manager.
-2. Wire the servo to pin 9 and the ultrasonic sensor to TRIG = 10 and ECHO = 11.
-3. Upload `PID_AdaptiveTunings` and open the Serial Monitor at 115200 baud.

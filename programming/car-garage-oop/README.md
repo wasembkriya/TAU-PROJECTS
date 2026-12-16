@@ -16,14 +16,3 @@ A small class hierarchy in MATLAB that models cars going through a repair garage
 ## Tools
 
 MATLAB (`classdef`, inheritance, handle classes)
-
-## How to run
-
-From this folder in MATLAB:
-
-```matlab
-c = car(1234, 'Dana');
-b = broken_car(c, {'flat tire', 'a/c'});
-f = b.fix();
-f.bill
-```
