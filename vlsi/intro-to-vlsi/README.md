@@ -8,6 +8,10 @@ Home assignments from the Intro to VLSI course: transistor-level CMOS design, si
 - **HW2 – Static CMOS complex gates:** pull-up/pull-down network design, duality and Euler-path transistor ordering with stick diagrams; then a 6-input gate Y = NOT(ABC + F + DE) taken through schematic, symbol, layout, DRC, LVS and Quantus parasitic extraction, with a testbench comparing rise/fall times before and after extraction (layout area ≈ 11.1 µm²). Report: [`HW2/HW2_report.pdf`](HW2/HW2_report.pdf)
 - **HW3 – Power and delay of an inverter and a NOR gate:** inverter and 2-input NOR driving 10 fF loads at V<sub>DD</sub> = 1.2 V; measured t<sub>pLH</sub>/t<sub>pHL</sub> per input, static, total and dynamic power, and compared PMOS widths W<sub>p</sub> = 240 nm vs. 480 nm (doubling W<sub>p</sub> brings the NOR pull-up delay from ≈128 ps down to ≈70 ps, matching the inverter). Also ran the NOR with both inputs tied as an inverter (parallel pull-down halves t<sub>pHL</sub> to ≈45 ps). Report: [`HW3/HW3_report.pdf`](HW3/HW3_report.pdf)
 
+## Disclaimer
+
+This repository does not contain the full course workspace. Files that include sensitive information, such as personal details, university server paths and account data, or the licensed PDK and its references, were deliberately left out. Screenshots in the reports were edited to hide server details. Layouts, simulation results, logs and tool state files are also not included.
+
 ## Coming next
 
 A larger four-person VLSI design project from this course will be added here in the future.
