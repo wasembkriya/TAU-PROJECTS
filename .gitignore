@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Arduino / build output
+build/
+*.elf
+*.hex
+
+# OrCAD / PSpice outputs (if the project is ever unzipped)
+*.dat
+*.out
+*.DBK
+*_pspmetadata.db
+*.mrk
+*.log
+
+# Office lock files
+~$*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
